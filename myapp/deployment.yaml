@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: myapp
-        image: abdelrahman1712/myapp:502e517
+        image: abdelrahman1712/myapp:b27c0b8
         ports:
         - containerPort: 8080
         readinessProbe:
